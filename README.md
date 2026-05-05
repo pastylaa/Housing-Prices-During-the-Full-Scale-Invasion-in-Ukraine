@@ -14,10 +14,10 @@
 
 ### Stakeholders
 
-* **Banks Fintech (eOselia)** — To refine collateral valuation for mortgages. Banks need to know the fair market price adjusted for energy and security risks to manage their eOselia loan portfolios.
-* **Real Estate Agencies Realtors** — To support more accurate property valuation and pricing strategies. Agents can justify price differences based on features like energy autonomy or building characteristics.
-* **Property Marketplaces (LUN, OLX, etc.)** — To enhance platform functionality through features such as a "Utility Safety Score" or automated price estimation tools based on listing parameters, helping users better compare properties.
-* **Individual Sellers Landlords** — To enable data-driven price optimization. Owners can estimate the fair market value of their property based on its characteristics and avoid underpricing or overpricing
+* **Banks Fintech (eOselia)**  — To refine collateral valuation for mortgages. Banks need to know the fair market price adjusted for energy and security risks to manage their eOselia loan portfolios.
+* **Real Estate Agencies Realtors**  — To support more accurate property valuation and pricing strategies. Agents can justify price differences based on features like energy autonomy or building characteristics.
+* **Property Marketplaces (LUN, OLX, etc.)**  — To enhance platform functionality through features such as a "Utility Safety Score" or automated price estimation tools based on listing parameters, helping users better compare properties.
+* **Individual Sellers Landlords**  — To enable data-driven price optimization. Owners can estimate the fair market value of their property based on its characteristics and avoid underpricing or overpricing
 
 ### Core Hypotheses
 
